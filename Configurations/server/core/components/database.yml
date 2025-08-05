@@ -1,0 +1,5 @@
+id: 6b49ab53-60d1-412b-83e6-0eafe286ef47
+type: database
+provider: sqlserver
+name: sqlserver
+description: SQL Server database

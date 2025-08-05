@@ -1,0 +1,17 @@
+id: 1b5374ac-23d3-4c88-a5cf-876f21986357
+name: ShoppingCenter
+type: application
+description: Shopping center
+author: CodeArchitects
+namespace: Ca.ShoppingCenter
+modelNamespace: Ca.ShoppingCenter.Model
+rootNamespace: Ca.ShoppingCenter.Containers
+baseApiUrl: ca/shoppingcenter
+isFederable: true
+interactions:
+- type: domain
+  targetId: 0bcd4d39-b618-4940-9052-995f7f4d544e
+  level: container
+- type: service
+  targetId: 03331a9c-1a7d-4b1b-a3c7-f69d3e7bc4ca
+  level: container

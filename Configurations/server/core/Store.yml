@@ -1,0 +1,29 @@
+id: 03331a9c-1a7d-4b1b-a3c7-f69d3e7bc4ca
+name: Store
+type: service
+description: Store Service
+namespace: Ca.ShoppingCenter.Store
+target:
+  framework: net
+  version: 9
+disableRequiredKeyword: true
+data:
+  orm: EntityFrameworkCore
+  multitenancy: true
+children:
+- id: b94c4447-c9f3-4af6-b460-d49f32069b6f
+  type: operation
+- id: 92465cf1-ae4f-4be6-86cb-e364c7810e1f
+  type: dto
+- id: 1bfda8c9-8654-4f1a-9822-931470212175
+  type: entity
+interactions:
+- type: database
+  targetId: 6b49ab53-60d1-412b-83e6-0eafe286ef47
+  level: component
+mappings:
+- entity: Product
+  contract: ProductDto
+- entity: Product
+  contract: ProductDto
+  inverse: true

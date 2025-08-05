@@ -1,0 +1,7 @@
+id: 5cd8b58f-579e-41e3-84e4-dbf8d59138ff
+name: SPA
+type: gateway
+description: SPA gateway
+port: 10000
+services:
+- service: 57d2b238-ee7f-5408-acd4-33bbb80e60bc

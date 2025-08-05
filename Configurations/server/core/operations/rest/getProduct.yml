@@ -1,0 +1,15 @@
+id: b94c4447-c9f3-4af6-b460-d49f32069b6f
+serviceId: 57d2b238-ee7f-5408-acd4-33bbb80e60bc
+type: operation
+name: getProduct
+description: Get product by id
+method: http_get
+parameters:
+- name: id
+  type: uuid
+  description: Get product by id
+  direction: in
+- name: result
+  type: ProductDto
+  description: The product
+  direction: out

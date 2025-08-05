@@ -1,0 +1,6 @@
+id: e90af082-5a83-4459-bc6e-691422630d4c
+name: Product
+type: scenario
+description: Product scenario
+domain: 0c1c342d-84ec-54ce-b36b-bea5a50290dc
+namespace: Ca.CaepFlow.Products.Product

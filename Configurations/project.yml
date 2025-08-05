@@ -1,0 +1,9 @@
+id: cd96e3b7-9119-42fe-bd25-ffb5cdb710f9
+name: MyProject
+type: c4-project
+description: This is a sample project configuration for C4 model generation.
+children:
+- id: edf2aaa9-aa55-49ae-a66b-936e1950ce03
+  type: software-system
+- id: 6d9236b8-51ad-4876-859a-9efb3a64ed72
+  type: person

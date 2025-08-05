@@ -1,0 +1,15 @@
+id: ae5c2789-5857-471e-b41a-bf02aec69412
+type: web-application
+name: ShoppingCenter
+description: WebApplication
+prefix: ca
+author: CodeArchitects
+target: angular@19
+architecture: single-page-application
+children:
+- id: 1b5374ac-23d3-4c88-a5cf-876f21986357
+  type: application
+- id: 0bcd4d39-b618-4940-9052-995f7f4d544e
+  type: domain
+- id: e90af082-5a83-4459-bc6e-691422630d4c
+  type: scenario

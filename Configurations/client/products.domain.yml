@@ -1,0 +1,10 @@
+id: 0bcd4d39-b618-4940-9052-995f7f4d544e
+name: Products
+type: domain
+description: Products domain
+application: 92fb4329-033e-5598-91ed-ddc530775ede
+namespace: Ca.CaepFlow.Products
+interactions:
+- type: scenario
+  targetId: e90af082-5a83-4459-bc6e-691422630d4c
+  level: container

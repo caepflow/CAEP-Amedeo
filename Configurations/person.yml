@@ -1,0 +1,8 @@
+id: 6d9236b8-51ad-4876-859a-9efb3a64ed72
+type: person
+description: Person that use the system
+name: Person
+interactions:
+- type: software-system
+  targetId: edf2aaa9-aa55-49ae-a66b-936e1950ce03
+  level: context
